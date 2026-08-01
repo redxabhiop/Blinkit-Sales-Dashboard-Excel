@@ -4,14 +4,6 @@ An interactive sales dashboard built in **Microsoft Excel** to analyze Blinkit s
 
 ---
 
-## 📸 Dashboard Preview
-
-> *(Add your dashboard screenshot in the `Image` folder as `Dashboard.png`)*
-
-![Dashboard](Image/Dashboard.png)
-
----
-
 ## 🎯 Project Objectives
 
 - Analyze Total Revenue
