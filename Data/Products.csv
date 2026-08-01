@@ -1,0 +1,501 @@
+"product_id";"product_name";"category";"sub_category";"brand";"cost_price";"mrp"
+1;"Amul Apple";"Fruits";"Apple";"Amul";55.0;68.75
+2;"Nestle Potato";"Vegetables";"Potato";"Nestle";60.0;75.0
+3;"Britannia Milk";"Dairy";"Milk";"Britannia";65.0;81.25
+4;"Tata Chips";"Snacks";"Chips";"Tata";70.0;87.5
+5;"Fortune Juice";"Beverages";"Juice";"Fortune";75.0;93.75
+6;"Dabur Bread";"Bakery";"Bread";"Dabur";80.0;100.0
+7;"Himalaya Frozen Peas";"Frozen Food";"Frozen Peas";"Himalaya";85.0;106.25
+8;"ITC Shampoo";"Personal Care";"Shampoo";"ITC";90.0;112.5
+9;"Parle Detergent";"Household";"Detergent";"Parle";95.0;118.75
+10;"Surf Excel Baby Wipes";"Baby Care";"Baby Wipes";"Surf Excel";100.0;125.0
+11;"Amul Banana";"Fruits";"Banana";"Amul";105.0;131.25
+12;"Nestle Tomato";"Vegetables";"Tomato";"Nestle";110.0;137.5
+13;"Britannia Curd";"Dairy";"Curd";"Britannia";115.0;143.75
+14;"Tata Biscuits";"Snacks";"Biscuits";"Tata";120.0;150.0
+15;"Fortune Soft Drink";"Beverages";"Soft Drink";"Fortune";125.0;156.25
+16;"Dabur Cake";"Bakery";"Cake";"Dabur";130.0;162.5
+17;"Himalaya Frozen Corn";"Frozen Food";"Frozen Corn";"Himalaya";135.0;168.75
+18;"ITC Soap";"Personal Care";"Soap";"ITC";140.0;175.0
+19;"Parle Floor Cleaner";"Household";"Floor Cleaner";"Parle";145.0;181.25
+20;"Surf Excel Baby Lotion";"Baby Care";"Baby Lotion";"Surf Excel";150.0;187.5
+21;"Amul Orange";"Fruits";"Orange";"Amul";155.0;193.75
+22;"Nestle Onion";"Vegetables";"Onion";"Nestle";160.0;200.0
+23;"Britannia Butter";"Dairy";"Butter";"Britannia";165.0;206.25
+24;"Tata Namkeen";"Snacks";"Namkeen";"Tata";170.0;212.5
+25;"Fortune Tea";"Beverages";"Tea";"Fortune";175.0;218.75
+26;"Dabur Bun";"Bakery";"Bun";"Dabur";180.0;225.0
+27;"Himalaya Pizza";"Frozen Food";"Pizza";"Himalaya";185.0;231.25
+28;"ITC Toothpaste";"Personal Care";"Toothpaste";"ITC";190.0;237.5
+29;"Parle Dishwash";"Household";"Dishwash";"Parle";195.0;243.75
+30;"Surf Excel Baby Soap";"Baby Care";"Baby Soap";"Surf Excel";200.0;250.0
+31;"Amul Mango";"Fruits";"Mango";"Amul";205.0;256.25
+32;"Nestle Carrot";"Vegetables";"Carrot";"Nestle";210.0;262.5
+33;"Britannia Cheese";"Dairy";"Cheese";"Britannia";215.0;268.75
+34;"Tata Cookies";"Snacks";"Cookies";"Tata";220.0;275.0
+35;"Fortune Coffee";"Beverages";"Coffee";"Fortune";225.0;281.25
+36;"Dabur Muffin";"Bakery";"Muffin";"Dabur";230.0;287.5
+37;"Himalaya Fries";"Frozen Food";"Fries";"Himalaya";235.0;293.75
+38;"ITC Face Wash";"Personal Care";"Face Wash";"ITC";240.0;300.0
+39;"Parle Tissue";"Household";"Tissue";"Parle";245.0;306.25
+40;"Surf Excel Diapers";"Baby Care";"Diapers";"Surf Excel";250.0;312.5
+41;"Amul Grapes";"Fruits";"Grapes";"Amul";255.0;318.75
+42;"Nestle Spinach";"Vegetables";"Spinach";"Nestle";260.0;325.0
+43;"Britannia Paneer";"Dairy";"Paneer";"Britannia";265.0;331.25
+44;"Tata Popcorn";"Snacks";"Popcorn";"Tata";270.0;337.5
+45;"Fortune Energy Drink";"Beverages";"Energy Drink";"Fortune";275.0;343.75
+46;"Dabur Croissant";"Bakery";"Croissant";"Dabur";280.0;350.0
+47;"Himalaya Ice Cream";"Frozen Food";"Ice Cream";"Himalaya";285.0;356.25
+48;"ITC Lotion";"Personal Care";"Lotion";"ITC";290.0;362.5
+49;"Parle Garbage Bag";"Household";"Garbage Bag";"Parle";295.0;368.75
+50;"Surf Excel Baby Powder";"Baby Care";"Baby Powder";"Surf Excel";300.0;375.0
+51;"Amul Apple";"Fruits";"Apple";"Amul";305.0;381.25
+52;"Nestle Potato";"Vegetables";"Potato";"Nestle";310.0;387.5
+53;"Britannia Milk";"Dairy";"Milk";"Britannia";315.0;393.75
+54;"Tata Chips";"Snacks";"Chips";"Tata";320.0;400.0
+55;"Fortune Juice";"Beverages";"Juice";"Fortune";325.0;406.25
+56;"Dabur Bread";"Bakery";"Bread";"Dabur";330.0;412.5
+57;"Himalaya Frozen Peas";"Frozen Food";"Frozen Peas";"Himalaya";335.0;418.75
+58;"ITC Shampoo";"Personal Care";"Shampoo";"ITC";340.0;425.0
+59;"Parle Detergent";"Household";"Detergent";"Parle";345.0;431.25
+60;"Surf Excel Baby Wipes";"Baby Care";"Baby Wipes";"Surf Excel";350.0;437.5
+61;"Amul Banana";"Fruits";"Banana";"Amul";355.0;443.75
+62;"Nestle Tomato";"Vegetables";"Tomato";"Nestle";360.0;450.0
+63;"Britannia Curd";"Dairy";"Curd";"Britannia";365.0;456.25
+64;"Tata Biscuits";"Snacks";"Biscuits";"Tata";370.0;462.5
+65;"Fortune Soft Drink";"Beverages";"Soft Drink";"Fortune";375.0;468.75
+66;"Dabur Cake";"Bakery";"Cake";"Dabur";380.0;475.0
+67;"Himalaya Frozen Corn";"Frozen Food";"Frozen Corn";"Himalaya";385.0;481.25
+68;"ITC Soap";"Personal Care";"Soap";"ITC";390.0;487.5
+69;"Parle Floor Cleaner";"Household";"Floor Cleaner";"Parle";395.0;493.75
+70;"Surf Excel Baby Lotion";"Baby Care";"Baby Lotion";"Surf Excel";400.0;500.0
+71;"Amul Orange";"Fruits";"Orange";"Amul";405.0;506.25
+72;"Nestle Onion";"Vegetables";"Onion";"Nestle";410.0;512.5
+73;"Britannia Butter";"Dairy";"Butter";"Britannia";415.0;518.75
+74;"Tata Namkeen";"Snacks";"Namkeen";"Tata";420.0;525.0
+75;"Fortune Tea";"Beverages";"Tea";"Fortune";425.0;531.25
+76;"Dabur Bun";"Bakery";"Bun";"Dabur";430.0;537.5
+77;"Himalaya Pizza";"Frozen Food";"Pizza";"Himalaya";435.0;543.75
+78;"ITC Toothpaste";"Personal Care";"Toothpaste";"ITC";440.0;550.0
+79;"Parle Dishwash";"Household";"Dishwash";"Parle";445.0;556.25
+80;"Surf Excel Baby Soap";"Baby Care";"Baby Soap";"Surf Excel";450.0;562.5
+81;"Amul Mango";"Fruits";"Mango";"Amul";455.0;568.75
+82;"Nestle Carrot";"Vegetables";"Carrot";"Nestle";460.0;575.0
+83;"Britannia Cheese";"Dairy";"Cheese";"Britannia";465.0;581.25
+84;"Tata Cookies";"Snacks";"Cookies";"Tata";470.0;587.5
+85;"Fortune Coffee";"Beverages";"Coffee";"Fortune";475.0;593.75
+86;"Dabur Muffin";"Bakery";"Muffin";"Dabur";480.0;600.0
+87;"Himalaya Fries";"Frozen Food";"Fries";"Himalaya";485.0;606.25
+88;"ITC Face Wash";"Personal Care";"Face Wash";"ITC";490.0;612.5
+89;"Parle Tissue";"Household";"Tissue";"Parle";495.0;618.75
+90;"Surf Excel Diapers";"Baby Care";"Diapers";"Surf Excel";50.0;62.5
+91;"Amul Grapes";"Fruits";"Grapes";"Amul";55.0;68.75
+92;"Nestle Spinach";"Vegetables";"Spinach";"Nestle";60.0;75.0
+93;"Britannia Paneer";"Dairy";"Paneer";"Britannia";65.0;81.25
+94;"Tata Popcorn";"Snacks";"Popcorn";"Tata";70.0;87.5
+95;"Fortune Energy Drink";"Beverages";"Energy Drink";"Fortune";75.0;93.75
+96;"Dabur Croissant";"Bakery";"Croissant";"Dabur";80.0;100.0
+97;"Himalaya Ice Cream";"Frozen Food";"Ice Cream";"Himalaya";85.0;106.25
+98;"ITC Lotion";"Personal Care";"Lotion";"ITC";90.0;112.5
+99;"Parle Garbage Bag";"Household";"Garbage Bag";"Parle";95.0;118.75
+100;"Surf Excel Baby Powder";"Baby Care";"Baby Powder";"Surf Excel";100.0;125.0
+101;"Amul Apple";"Fruits";"Apple";"Amul";105.0;131.25
+102;"Nestle Potato";"Vegetables";"Potato";"Nestle";110.0;137.5
+103;"Britannia Milk";"Dairy";"Milk";"Britannia";115.0;143.75
+104;"Tata Chips";"Snacks";"Chips";"Tata";120.0;150.0
+105;"Fortune Juice";"Beverages";"Juice";"Fortune";125.0;156.25
+106;"Dabur Bread";"Bakery";"Bread";"Dabur";130.0;162.5
+107;"Himalaya Frozen Peas";"Frozen Food";"Frozen Peas";"Himalaya";135.0;168.75
+108;"ITC Shampoo";"Personal Care";"Shampoo";"ITC";140.0;175.0
+109;"Parle Detergent";"Household";"Detergent";"Parle";145.0;181.25
+110;"Surf Excel Baby Wipes";"Baby Care";"Baby Wipes";"Surf Excel";150.0;187.5
+111;"Amul Banana";"Fruits";"Banana";"Amul";155.0;193.75
+112;"Nestle Tomato";"Vegetables";"Tomato";"Nestle";160.0;200.0
+113;"Britannia Curd";"Dairy";"Curd";"Britannia";165.0;206.25
+114;"Tata Biscuits";"Snacks";"Biscuits";"Tata";170.0;212.5
+115;"Fortune Soft Drink";"Beverages";"Soft Drink";"Fortune";175.0;218.75
+116;"Dabur Cake";"Bakery";"Cake";"Dabur";180.0;225.0
+117;"Himalaya Frozen Corn";"Frozen Food";"Frozen Corn";"Himalaya";185.0;231.25
+118;"ITC Soap";"Personal Care";"Soap";"ITC";190.0;237.5
+119;"Parle Floor Cleaner";"Household";"Floor Cleaner";"Parle";195.0;243.75
+120;"Surf Excel Baby Lotion";"Baby Care";"Baby Lotion";"Surf Excel";200.0;250.0
+121;"Amul Orange";"Fruits";"Orange";"Amul";205.0;256.25
+122;"Nestle Onion";"Vegetables";"Onion";"Nestle";210.0;262.5
+123;"Britannia Butter";"Dairy";"Butter";"Britannia";215.0;268.75
+124;"Tata Namkeen";"Snacks";"Namkeen";"Tata";220.0;275.0
+125;"Fortune Tea";"Beverages";"Tea";"Fortune";225.0;281.25
+126;"Dabur Bun";"Bakery";"Bun";"Dabur";230.0;287.5
+127;"Himalaya Pizza";"Frozen Food";"Pizza";"Himalaya";235.0;293.75
+128;"ITC Toothpaste";"Personal Care";"Toothpaste";"ITC";240.0;300.0
+129;"Parle Dishwash";"Household";"Dishwash";"Parle";245.0;306.25
+130;"Surf Excel Baby Soap";"Baby Care";"Baby Soap";"Surf Excel";250.0;312.5
+131;"Amul Mango";"Fruits";"Mango";"Amul";255.0;318.75
+132;"Nestle Carrot";"Vegetables";"Carrot";"Nestle";260.0;325.0
+133;"Britannia Cheese";"Dairy";"Cheese";"Britannia";265.0;331.25
+134;"Tata Cookies";"Snacks";"Cookies";"Tata";270.0;337.5
+135;"Fortune Coffee";"Beverages";"Coffee";"Fortune";275.0;343.75
+136;"Dabur Muffin";"Bakery";"Muffin";"Dabur";280.0;350.0
+137;"Himalaya Fries";"Frozen Food";"Fries";"Himalaya";285.0;356.25
+138;"ITC Face Wash";"Personal Care";"Face Wash";"ITC";290.0;362.5
+139;"Parle Tissue";"Household";"Tissue";"Parle";295.0;368.75
+140;"Surf Excel Diapers";"Baby Care";"Diapers";"Surf Excel";300.0;375.0
+141;"Amul Grapes";"Fruits";"Grapes";"Amul";305.0;381.25
+142;"Nestle Spinach";"Vegetables";"Spinach";"Nestle";310.0;387.5
+143;"Britannia Paneer";"Dairy";"Paneer";"Britannia";315.0;393.75
+144;"Tata Popcorn";"Snacks";"Popcorn";"Tata";320.0;400.0
+145;"Fortune Energy Drink";"Beverages";"Energy Drink";"Fortune";325.0;406.25
+146;"Dabur Croissant";"Bakery";"Croissant";"Dabur";330.0;412.5
+147;"Himalaya Ice Cream";"Frozen Food";"Ice Cream";"Himalaya";335.0;418.75
+148;"ITC Lotion";"Personal Care";"Lotion";"ITC";340.0;425.0
+149;"Parle Garbage Bag";"Household";"Garbage Bag";"Parle";345.0;431.25
+150;"Surf Excel Baby Powder";"Baby Care";"Baby Powder";"Surf Excel";350.0;437.5
+151;"Amul Apple";"Fruits";"Apple";"Amul";355.0;443.75
+152;"Nestle Potato";"Vegetables";"Potato";"Nestle";360.0;450.0
+153;"Britannia Milk";"Dairy";"Milk";"Britannia";365.0;456.25
+154;"Tata Chips";"Snacks";"Chips";"Tata";370.0;462.5
+155;"Fortune Juice";"Beverages";"Juice";"Fortune";375.0;468.75
+156;"Dabur Bread";"Bakery";"Bread";"Dabur";380.0;475.0
+157;"Himalaya Frozen Peas";"Frozen Food";"Frozen Peas";"Himalaya";385.0;481.25
+158;"ITC Shampoo";"Personal Care";"Shampoo";"ITC";390.0;487.5
+159;"Parle Detergent";"Household";"Detergent";"Parle";395.0;493.75
+160;"Surf Excel Baby Wipes";"Baby Care";"Baby Wipes";"Surf Excel";400.0;500.0
+161;"Amul Banana";"Fruits";"Banana";"Amul";405.0;506.25
+162;"Nestle Tomato";"Vegetables";"Tomato";"Nestle";410.0;512.5
+163;"Britannia Curd";"Dairy";"Curd";"Britannia";415.0;518.75
+164;"Tata Biscuits";"Snacks";"Biscuits";"Tata";420.0;525.0
+165;"Fortune Soft Drink";"Beverages";"Soft Drink";"Fortune";425.0;531.25
+166;"Dabur Cake";"Bakery";"Cake";"Dabur";430.0;537.5
+167;"Himalaya Frozen Corn";"Frozen Food";"Frozen Corn";"Himalaya";435.0;543.75
+168;"ITC Soap";"Personal Care";"Soap";"ITC";440.0;550.0
+169;"Parle Floor Cleaner";"Household";"Floor Cleaner";"Parle";445.0;556.25
+170;"Surf Excel Baby Lotion";"Baby Care";"Baby Lotion";"Surf Excel";450.0;562.5
+171;"Amul Orange";"Fruits";"Orange";"Amul";455.0;568.75
+172;"Nestle Onion";"Vegetables";"Onion";"Nestle";460.0;575.0
+173;"Britannia Butter";"Dairy";"Butter";"Britannia";465.0;581.25
+174;"Tata Namkeen";"Snacks";"Namkeen";"Tata";470.0;587.5
+175;"Fortune Tea";"Beverages";"Tea";"Fortune";475.0;593.75
+176;"Dabur Bun";"Bakery";"Bun";"Dabur";480.0;600.0
+177;"Himalaya Pizza";"Frozen Food";"Pizza";"Himalaya";485.0;606.25
+178;"ITC Toothpaste";"Personal Care";"Toothpaste";"ITC";490.0;612.5
+179;"Parle Dishwash";"Household";"Dishwash";"Parle";495.0;618.75
+180;"Surf Excel Baby Soap";"Baby Care";"Baby Soap";"Surf Excel";50.0;62.5
+181;"Amul Mango";"Fruits";"Mango";"Amul";55.0;68.75
+182;"Nestle Carrot";"Vegetables";"Carrot";"Nestle";60.0;75.0
+183;"Britannia Cheese";"Dairy";"Cheese";"Britannia";65.0;81.25
+184;"Tata Cookies";"Snacks";"Cookies";"Tata";70.0;87.5
+185;"Fortune Coffee";"Beverages";"Coffee";"Fortune";75.0;93.75
+186;"Dabur Muffin";"Bakery";"Muffin";"Dabur";80.0;100.0
+187;"Himalaya Fries";"Frozen Food";"Fries";"Himalaya";85.0;106.25
+188;"ITC Face Wash";"Personal Care";"Face Wash";"ITC";90.0;112.5
+189;"Parle Tissue";"Household";"Tissue";"Parle";95.0;118.75
+190;"Surf Excel Diapers";"Baby Care";"Diapers";"Surf Excel";100.0;125.0
+191;"Amul Grapes";"Fruits";"Grapes";"Amul";105.0;131.25
+192;"Nestle Spinach";"Vegetables";"Spinach";"Nestle";110.0;137.5
+193;"Britannia Paneer";"Dairy";"Paneer";"Britannia";115.0;143.75
+194;"Tata Popcorn";"Snacks";"Popcorn";"Tata";120.0;150.0
+195;"Fortune Energy Drink";"Beverages";"Energy Drink";"Fortune";125.0;156.25
+196;"Dabur Croissant";"Bakery";"Croissant";"Dabur";130.0;162.5
+197;"Himalaya Ice Cream";"Frozen Food";"Ice Cream";"Himalaya";135.0;168.75
+198;"ITC Lotion";"Personal Care";"Lotion";"ITC";140.0;175.0
+199;"Parle Garbage Bag";"Household";"Garbage Bag";"Parle";145.0;181.25
+200;"Surf Excel Baby Powder";"Baby Care";"Baby Powder";"Surf Excel";150.0;187.5
+201;"Amul Apple";"Fruits";"Apple";"Amul";155.0;193.75
+202;"Nestle Potato";"Vegetables";"Potato";"Nestle";160.0;200.0
+203;"Britannia Milk";"Dairy";"Milk";"Britannia";165.0;206.25
+204;"Tata Chips";"Snacks";"Chips";"Tata";170.0;212.5
+205;"Fortune Juice";"Beverages";"Juice";"Fortune";175.0;218.75
+206;"Dabur Bread";"Bakery";"Bread";"Dabur";180.0;225.0
+207;"Himalaya Frozen Peas";"Frozen Food";"Frozen Peas";"Himalaya";185.0;231.25
+208;"ITC Shampoo";"Personal Care";"Shampoo";"ITC";190.0;237.5
+209;"Parle Detergent";"Household";"Detergent";"Parle";195.0;243.75
+210;"Surf Excel Baby Wipes";"Baby Care";"Baby Wipes";"Surf Excel";200.0;250.0
+211;"Amul Banana";"Fruits";"Banana";"Amul";205.0;256.25
+212;"Nestle Tomato";"Vegetables";"Tomato";"Nestle";210.0;262.5
+213;"Britannia Curd";"Dairy";"Curd";"Britannia";215.0;268.75
+214;"Tata Biscuits";"Snacks";"Biscuits";"Tata";220.0;275.0
+215;"Fortune Soft Drink";"Beverages";"Soft Drink";"Fortune";225.0;281.25
+216;"Dabur Cake";"Bakery";"Cake";"Dabur";230.0;287.5
+217;"Himalaya Frozen Corn";"Frozen Food";"Frozen Corn";"Himalaya";235.0;293.75
+218;"ITC Soap";"Personal Care";"Soap";"ITC";240.0;300.0
+219;"Parle Floor Cleaner";"Household";"Floor Cleaner";"Parle";245.0;306.25
+220;"Surf Excel Baby Lotion";"Baby Care";"Baby Lotion";"Surf Excel";250.0;312.5
+221;"Amul Orange";"Fruits";"Orange";"Amul";255.0;318.75
+222;"Nestle Onion";"Vegetables";"Onion";"Nestle";260.0;325.0
+223;"Britannia Butter";"Dairy";"Butter";"Britannia";265.0;331.25
+224;"Tata Namkeen";"Snacks";"Namkeen";"Tata";270.0;337.5
+225;"Fortune Tea";"Beverages";"Tea";"Fortune";275.0;343.75
+226;"Dabur Bun";"Bakery";"Bun";"Dabur";280.0;350.0
+227;"Himalaya Pizza";"Frozen Food";"Pizza";"Himalaya";285.0;356.25
+228;"ITC Toothpaste";"Personal Care";"Toothpaste";"ITC";290.0;362.5
+229;"Parle Dishwash";"Household";"Dishwash";"Parle";295.0;368.75
+230;"Surf Excel Baby Soap";"Baby Care";"Baby Soap";"Surf Excel";300.0;375.0
+231;"Amul Mango";"Fruits";"Mango";"Amul";305.0;381.25
+232;"Nestle Carrot";"Vegetables";"Carrot";"Nestle";310.0;387.5
+233;"Britannia Cheese";"Dairy";"Cheese";"Britannia";315.0;393.75
+234;"Tata Cookies";"Snacks";"Cookies";"Tata";320.0;400.0
+235;"Fortune Coffee";"Beverages";"Coffee";"Fortune";325.0;406.25
+236;"Dabur Muffin";"Bakery";"Muffin";"Dabur";330.0;412.5
+237;"Himalaya Fries";"Frozen Food";"Fries";"Himalaya";335.0;418.75
+238;"ITC Face Wash";"Personal Care";"Face Wash";"ITC";340.0;425.0
+239;"Parle Tissue";"Household";"Tissue";"Parle";345.0;431.25
+240;"Surf Excel Diapers";"Baby Care";"Diapers";"Surf Excel";350.0;437.5
+241;"Amul Grapes";"Fruits";"Grapes";"Amul";355.0;443.75
+242;"Nestle Spinach";"Vegetables";"Spinach";"Nestle";360.0;450.0
+243;"Britannia Paneer";"Dairy";"Paneer";"Britannia";365.0;456.25
+244;"Tata Popcorn";"Snacks";"Popcorn";"Tata";370.0;462.5
+245;"Fortune Energy Drink";"Beverages";"Energy Drink";"Fortune";375.0;468.75
+246;"Dabur Croissant";"Bakery";"Croissant";"Dabur";380.0;475.0
+247;"Himalaya Ice Cream";"Frozen Food";"Ice Cream";"Himalaya";385.0;481.25
+248;"ITC Lotion";"Personal Care";"Lotion";"ITC";390.0;487.5
+249;"Parle Garbage Bag";"Household";"Garbage Bag";"Parle";395.0;493.75
+250;"Surf Excel Baby Powder";"Baby Care";"Baby Powder";"Surf Excel";400.0;500.0
+251;"Amul Apple";"Fruits";"Apple";"Amul";405.0;506.25
+252;"Nestle Potato";"Vegetables";"Potato";"Nestle";410.0;512.5
+253;"Britannia Milk";"Dairy";"Milk";"Britannia";415.0;518.75
+254;"Tata Chips";"Snacks";"Chips";"Tata";420.0;525.0
+255;"Fortune Juice";"Beverages";"Juice";"Fortune";425.0;531.25
+256;"Dabur Bread";"Bakery";"Bread";"Dabur";430.0;537.5
+257;"Himalaya Frozen Peas";"Frozen Food";"Frozen Peas";"Himalaya";435.0;543.75
+258;"ITC Shampoo";"Personal Care";"Shampoo";"ITC";440.0;550.0
+259;"Parle Detergent";"Household";"Detergent";"Parle";445.0;556.25
+260;"Surf Excel Baby Wipes";"Baby Care";"Baby Wipes";"Surf Excel";450.0;562.5
+261;"Amul Banana";"Fruits";"Banana";"Amul";455.0;568.75
+262;"Nestle Tomato";"Vegetables";"Tomato";"Nestle";460.0;575.0
+263;"Britannia Curd";"Dairy";"Curd";"Britannia";465.0;581.25
+264;"Tata Biscuits";"Snacks";"Biscuits";"Tata";470.0;587.5
+265;"Fortune Soft Drink";"Beverages";"Soft Drink";"Fortune";475.0;593.75
+266;"Dabur Cake";"Bakery";"Cake";"Dabur";480.0;600.0
+267;"Himalaya Frozen Corn";"Frozen Food";"Frozen Corn";"Himalaya";485.0;606.25
+268;"ITC Soap";"Personal Care";"Soap";"ITC";490.0;612.5
+269;"Parle Floor Cleaner";"Household";"Floor Cleaner";"Parle";495.0;618.75
+270;"Surf Excel Baby Lotion";"Baby Care";"Baby Lotion";"Surf Excel";50.0;62.5
+271;"Amul Orange";"Fruits";"Orange";"Amul";55.0;68.75
+272;"Nestle Onion";"Vegetables";"Onion";"Nestle";60.0;75.0
+273;"Britannia Butter";"Dairy";"Butter";"Britannia";65.0;81.25
+274;"Tata Namkeen";"Snacks";"Namkeen";"Tata";70.0;87.5
+275;"Fortune Tea";"Beverages";"Tea";"Fortune";75.0;93.75
+276;"Dabur Bun";"Bakery";"Bun";"Dabur";80.0;100.0
+277;"Himalaya Pizza";"Frozen Food";"Pizza";"Himalaya";85.0;106.25
+278;"ITC Toothpaste";"Personal Care";"Toothpaste";"ITC";90.0;112.5
+279;"Parle Dishwash";"Household";"Dishwash";"Parle";95.0;118.75
+280;"Surf Excel Baby Soap";"Baby Care";"Baby Soap";"Surf Excel";100.0;125.0
+281;"Amul Mango";"Fruits";"Mango";"Amul";105.0;131.25
+282;"Nestle Carrot";"Vegetables";"Carrot";"Nestle";110.0;137.5
+283;"Britannia Cheese";"Dairy";"Cheese";"Britannia";115.0;143.75
+284;"Tata Cookies";"Snacks";"Cookies";"Tata";120.0;150.0
+285;"Fortune Coffee";"Beverages";"Coffee";"Fortune";125.0;156.25
+286;"Dabur Muffin";"Bakery";"Muffin";"Dabur";130.0;162.5
+287;"Himalaya Fries";"Frozen Food";"Fries";"Himalaya";135.0;168.75
+288;"ITC Face Wash";"Personal Care";"Face Wash";"ITC";140.0;175.0
+289;"Parle Tissue";"Household";"Tissue";"Parle";145.0;181.25
+290;"Surf Excel Diapers";"Baby Care";"Diapers";"Surf Excel";150.0;187.5
+291;"Amul Grapes";"Fruits";"Grapes";"Amul";155.0;193.75
+292;"Nestle Spinach";"Vegetables";"Spinach";"Nestle";160.0;200.0
+293;"Britannia Paneer";"Dairy";"Paneer";"Britannia";165.0;206.25
+294;"Tata Popcorn";"Snacks";"Popcorn";"Tata";170.0;212.5
+295;"Fortune Energy Drink";"Beverages";"Energy Drink";"Fortune";175.0;218.75
+296;"Dabur Croissant";"Bakery";"Croissant";"Dabur";180.0;225.0
+297;"Himalaya Ice Cream";"Frozen Food";"Ice Cream";"Himalaya";185.0;231.25
+298;"ITC Lotion";"Personal Care";"Lotion";"ITC";190.0;237.5
+299;"Parle Garbage Bag";"Household";"Garbage Bag";"Parle";195.0;243.75
+300;"Surf Excel Baby Powder";"Baby Care";"Baby Powder";"Surf Excel";200.0;250.0
+301;"Amul Apple";"Fruits";"Apple";"Amul";205.0;256.25
+302;"Nestle Potato";"Vegetables";"Potato";"Nestle";210.0;262.5
+303;"Britannia Milk";"Dairy";"Milk";"Britannia";215.0;268.75
+304;"Tata Chips";"Snacks";"Chips";"Tata";220.0;275.0
+305;"Fortune Juice";"Beverages";"Juice";"Fortune";225.0;281.25
+306;"Dabur Bread";"Bakery";"Bread";"Dabur";230.0;287.5
+307;"Himalaya Frozen Peas";"Frozen Food";"Frozen Peas";"Himalaya";235.0;293.75
+308;"ITC Shampoo";"Personal Care";"Shampoo";"ITC";240.0;300.0
+309;"Parle Detergent";"Household";"Detergent";"Parle";245.0;306.25
+310;"Surf Excel Baby Wipes";"Baby Care";"Baby Wipes";"Surf Excel";250.0;312.5
+311;"Amul Banana";"Fruits";"Banana";"Amul";255.0;318.75
+312;"Nestle Tomato";"Vegetables";"Tomato";"Nestle";260.0;325.0
+313;"Britannia Curd";"Dairy";"Curd";"Britannia";265.0;331.25
+314;"Tata Biscuits";"Snacks";"Biscuits";"Tata";270.0;337.5
+315;"Fortune Soft Drink";"Beverages";"Soft Drink";"Fortune";275.0;343.75
+316;"Dabur Cake";"Bakery";"Cake";"Dabur";280.0;350.0
+317;"Himalaya Frozen Corn";"Frozen Food";"Frozen Corn";"Himalaya";285.0;356.25
+318;"ITC Soap";"Personal Care";"Soap";"ITC";290.0;362.5
+319;"Parle Floor Cleaner";"Household";"Floor Cleaner";"Parle";295.0;368.75
+320;"Surf Excel Baby Lotion";"Baby Care";"Baby Lotion";"Surf Excel";300.0;375.0
+321;"Amul Orange";"Fruits";"Orange";"Amul";305.0;381.25
+322;"Nestle Onion";"Vegetables";"Onion";"Nestle";310.0;387.5
+323;"Britannia Butter";"Dairy";"Butter";"Britannia";315.0;393.75
+324;"Tata Namkeen";"Snacks";"Namkeen";"Tata";320.0;400.0
+325;"Fortune Tea";"Beverages";"Tea";"Fortune";325.0;406.25
+326;"Dabur Bun";"Bakery";"Bun";"Dabur";330.0;412.5
+327;"Himalaya Pizza";"Frozen Food";"Pizza";"Himalaya";335.0;418.75
+328;"ITC Toothpaste";"Personal Care";"Toothpaste";"ITC";340.0;425.0
+329;"Parle Dishwash";"Household";"Dishwash";"Parle";345.0;431.25
+330;"Surf Excel Baby Soap";"Baby Care";"Baby Soap";"Surf Excel";350.0;437.5
+331;"Amul Mango";"Fruits";"Mango";"Amul";355.0;443.75
+332;"Nestle Carrot";"Vegetables";"Carrot";"Nestle";360.0;450.0
+333;"Britannia Cheese";"Dairy";"Cheese";"Britannia";365.0;456.25
+334;"Tata Cookies";"Snacks";"Cookies";"Tata";370.0;462.5
+335;"Fortune Coffee";"Beverages";"Coffee";"Fortune";375.0;468.75
+336;"Dabur Muffin";"Bakery";"Muffin";"Dabur";380.0;475.0
+337;"Himalaya Fries";"Frozen Food";"Fries";"Himalaya";385.0;481.25
+338;"ITC Face Wash";"Personal Care";"Face Wash";"ITC";390.0;487.5
+339;"Parle Tissue";"Household";"Tissue";"Parle";395.0;493.75
+340;"Surf Excel Diapers";"Baby Care";"Diapers";"Surf Excel";400.0;500.0
+341;"Amul Grapes";"Fruits";"Grapes";"Amul";405.0;506.25
+342;"Nestle Spinach";"Vegetables";"Spinach";"Nestle";410.0;512.5
+343;"Britannia Paneer";"Dairy";"Paneer";"Britannia";415.0;518.75
+344;"Tata Popcorn";"Snacks";"Popcorn";"Tata";420.0;525.0
+345;"Fortune Energy Drink";"Beverages";"Energy Drink";"Fortune";425.0;531.25
+346;"Dabur Croissant";"Bakery";"Croissant";"Dabur";430.0;537.5
+347;"Himalaya Ice Cream";"Frozen Food";"Ice Cream";"Himalaya";435.0;543.75
+348;"ITC Lotion";"Personal Care";"Lotion";"ITC";440.0;550.0
+349;"Parle Garbage Bag";"Household";"Garbage Bag";"Parle";445.0;556.25
+350;"Surf Excel Baby Powder";"Baby Care";"Baby Powder";"Surf Excel";450.0;562.5
+351;"Amul Apple";"Fruits";"Apple";"Amul";455.0;568.75
+352;"Nestle Potato";"Vegetables";"Potato";"Nestle";460.0;575.0
+353;"Britannia Milk";"Dairy";"Milk";"Britannia";465.0;581.25
+354;"Tata Chips";"Snacks";"Chips";"Tata";470.0;587.5
+355;"Fortune Juice";"Beverages";"Juice";"Fortune";475.0;593.75
+356;"Dabur Bread";"Bakery";"Bread";"Dabur";480.0;600.0
+357;"Himalaya Frozen Peas";"Frozen Food";"Frozen Peas";"Himalaya";485.0;606.25
+358;"ITC Shampoo";"Personal Care";"Shampoo";"ITC";490.0;612.5
+359;"Parle Detergent";"Household";"Detergent";"Parle";495.0;618.75
+360;"Surf Excel Baby Wipes";"Baby Care";"Baby Wipes";"Surf Excel";50.0;62.5
+361;"Amul Banana";"Fruits";"Banana";"Amul";55.0;68.75
+362;"Nestle Tomato";"Vegetables";"Tomato";"Nestle";60.0;75.0
+363;"Britannia Curd";"Dairy";"Curd";"Britannia";65.0;81.25
+364;"Tata Biscuits";"Snacks";"Biscuits";"Tata";70.0;87.5
+365;"Fortune Soft Drink";"Beverages";"Soft Drink";"Fortune";75.0;93.75
+366;"Dabur Cake";"Bakery";"Cake";"Dabur";80.0;100.0
+367;"Himalaya Frozen Corn";"Frozen Food";"Frozen Corn";"Himalaya";85.0;106.25
+368;"ITC Soap";"Personal Care";"Soap";"ITC";90.0;112.5
+369;"Parle Floor Cleaner";"Household";"Floor Cleaner";"Parle";95.0;118.75
+370;"Surf Excel Baby Lotion";"Baby Care";"Baby Lotion";"Surf Excel";100.0;125.0
+371;"Amul Orange";"Fruits";"Orange";"Amul";105.0;131.25
+372;"Nestle Onion";"Vegetables";"Onion";"Nestle";110.0;137.5
+373;"Britannia Butter";"Dairy";"Butter";"Britannia";115.0;143.75
+374;"Tata Namkeen";"Snacks";"Namkeen";"Tata";120.0;150.0
+375;"Fortune Tea";"Beverages";"Tea";"Fortune";125.0;156.25
+376;"Dabur Bun";"Bakery";"Bun";"Dabur";130.0;162.5
+377;"Himalaya Pizza";"Frozen Food";"Pizza";"Himalaya";135.0;168.75
+378;"ITC Toothpaste";"Personal Care";"Toothpaste";"ITC";140.0;175.0
+379;"Parle Dishwash";"Household";"Dishwash";"Parle";145.0;181.25
+380;"Surf Excel Baby Soap";"Baby Care";"Baby Soap";"Surf Excel";150.0;187.5
+381;"Amul Mango";"Fruits";"Mango";"Amul";155.0;193.75
+382;"Nestle Carrot";"Vegetables";"Carrot";"Nestle";160.0;200.0
+383;"Britannia Cheese";"Dairy";"Cheese";"Britannia";165.0;206.25
+384;"Tata Cookies";"Snacks";"Cookies";"Tata";170.0;212.5
+385;"Fortune Coffee";"Beverages";"Coffee";"Fortune";175.0;218.75
+386;"Dabur Muffin";"Bakery";"Muffin";"Dabur";180.0;225.0
+387;"Himalaya Fries";"Frozen Food";"Fries";"Himalaya";185.0;231.25
+388;"ITC Face Wash";"Personal Care";"Face Wash";"ITC";190.0;237.5
+389;"Parle Tissue";"Household";"Tissue";"Parle";195.0;243.75
+390;"Surf Excel Diapers";"Baby Care";"Diapers";"Surf Excel";200.0;250.0
+391;"Amul Grapes";"Fruits";"Grapes";"Amul";205.0;256.25
+392;"Nestle Spinach";"Vegetables";"Spinach";"Nestle";210.0;262.5
+393;"Britannia Paneer";"Dairy";"Paneer";"Britannia";215.0;268.75
+394;"Tata Popcorn";"Snacks";"Popcorn";"Tata";220.0;275.0
+395;"Fortune Energy Drink";"Beverages";"Energy Drink";"Fortune";225.0;281.25
+396;"Dabur Croissant";"Bakery";"Croissant";"Dabur";230.0;287.5
+397;"Himalaya Ice Cream";"Frozen Food";"Ice Cream";"Himalaya";235.0;293.75
+398;"ITC Lotion";"Personal Care";"Lotion";"ITC";240.0;300.0
+399;"Parle Garbage Bag";"Household";"Garbage Bag";"Parle";245.0;306.25
+400;"Surf Excel Baby Powder";"Baby Care";"Baby Powder";"Surf Excel";250.0;312.5
+401;"Amul Apple";"Fruits";"Apple";"Amul";255.0;318.75
+402;"Nestle Potato";"Vegetables";"Potato";"Nestle";260.0;325.0
+403;"Britannia Milk";"Dairy";"Milk";"Britannia";265.0;331.25
+404;"Tata Chips";"Snacks";"Chips";"Tata";270.0;337.5
+405;"Fortune Juice";"Beverages";"Juice";"Fortune";275.0;343.75
+406;"Dabur Bread";"Bakery";"Bread";"Dabur";280.0;350.0
+407;"Himalaya Frozen Peas";"Frozen Food";"Frozen Peas";"Himalaya";285.0;356.25
+408;"ITC Shampoo";"Personal Care";"Shampoo";"ITC";290.0;362.5
+409;"Parle Detergent";"Household";"Detergent";"Parle";295.0;368.75
+410;"Surf Excel Baby Wipes";"Baby Care";"Baby Wipes";"Surf Excel";300.0;375.0
+411;"Amul Banana";"Fruits";"Banana";"Amul";305.0;381.25
+412;"Nestle Tomato";"Vegetables";"Tomato";"Nestle";310.0;387.5
+413;"Britannia Curd";"Dairy";"Curd";"Britannia";315.0;393.75
+414;"Tata Biscuits";"Snacks";"Biscuits";"Tata";320.0;400.0
+415;"Fortune Soft Drink";"Beverages";"Soft Drink";"Fortune";325.0;406.25
+416;"Dabur Cake";"Bakery";"Cake";"Dabur";330.0;412.5
+417;"Himalaya Frozen Corn";"Frozen Food";"Frozen Corn";"Himalaya";335.0;418.75
+418;"ITC Soap";"Personal Care";"Soap";"ITC";340.0;425.0
+419;"Parle Floor Cleaner";"Household";"Floor Cleaner";"Parle";345.0;431.25
+420;"Surf Excel Baby Lotion";"Baby Care";"Baby Lotion";"Surf Excel";350.0;437.5
+421;"Amul Orange";"Fruits";"Orange";"Amul";355.0;443.75
+422;"Nestle Onion";"Vegetables";"Onion";"Nestle";360.0;450.0
+423;"Britannia Butter";"Dairy";"Butter";"Britannia";365.0;456.25
+424;"Tata Namkeen";"Snacks";"Namkeen";"Tata";370.0;462.5
+425;"Fortune Tea";"Beverages";"Tea";"Fortune";375.0;468.75
+426;"Dabur Bun";"Bakery";"Bun";"Dabur";380.0;475.0
+427;"Himalaya Pizza";"Frozen Food";"Pizza";"Himalaya";385.0;481.25
+428;"ITC Toothpaste";"Personal Care";"Toothpaste";"ITC";390.0;487.5
+429;"Parle Dishwash";"Household";"Dishwash";"Parle";395.0;493.75
+430;"Surf Excel Baby Soap";"Baby Care";"Baby Soap";"Surf Excel";400.0;500.0
+431;"Amul Mango";"Fruits";"Mango";"Amul";405.0;506.25
+432;"Nestle Carrot";"Vegetables";"Carrot";"Nestle";410.0;512.5
+433;"Britannia Cheese";"Dairy";"Cheese";"Britannia";415.0;518.75
+434;"Tata Cookies";"Snacks";"Cookies";"Tata";420.0;525.0
+435;"Fortune Coffee";"Beverages";"Coffee";"Fortune";425.0;531.25
+436;"Dabur Muffin";"Bakery";"Muffin";"Dabur";430.0;537.5
+437;"Himalaya Fries";"Frozen Food";"Fries";"Himalaya";435.0;543.75
+438;"ITC Face Wash";"Personal Care";"Face Wash";"ITC";440.0;550.0
+439;"Parle Tissue";"Household";"Tissue";"Parle";445.0;556.25
+440;"Surf Excel Diapers";"Baby Care";"Diapers";"Surf Excel";450.0;562.5
+441;"Amul Grapes";"Fruits";"Grapes";"Amul";455.0;568.75
+442;"Nestle Spinach";"Vegetables";"Spinach";"Nestle";460.0;575.0
+443;"Britannia Paneer";"Dairy";"Paneer";"Britannia";465.0;581.25
+444;"Tata Popcorn";"Snacks";"Popcorn";"Tata";470.0;587.5
+445;"Fortune Energy Drink";"Beverages";"Energy Drink";"Fortune";475.0;593.75
+446;"Dabur Croissant";"Bakery";"Croissant";"Dabur";480.0;600.0
+447;"Himalaya Ice Cream";"Frozen Food";"Ice Cream";"Himalaya";485.0;606.25
+448;"ITC Lotion";"Personal Care";"Lotion";"ITC";490.0;612.5
+449;"Parle Garbage Bag";"Household";"Garbage Bag";"Parle";495.0;618.75
+450;"Surf Excel Baby Powder";"Baby Care";"Baby Powder";"Surf Excel";50.0;62.5
+451;"Amul Apple";"Fruits";"Apple";"Amul";55.0;68.75
+452;"Nestle Potato";"Vegetables";"Potato";"Nestle";60.0;75.0
+453;"Britannia Milk";"Dairy";"Milk";"Britannia";65.0;81.25
+454;"Tata Chips";"Snacks";"Chips";"Tata";70.0;87.5
+455;"Fortune Juice";"Beverages";"Juice";"Fortune";75.0;93.75
+456;"Dabur Bread";"Bakery";"Bread";"Dabur";80.0;100.0
+457;"Himalaya Frozen Peas";"Frozen Food";"Frozen Peas";"Himalaya";85.0;106.25
+458;"ITC Shampoo";"Personal Care";"Shampoo";"ITC";90.0;112.5
+459;"Parle Detergent";"Household";"Detergent";"Parle";95.0;118.75
+460;"Surf Excel Baby Wipes";"Baby Care";"Baby Wipes";"Surf Excel";100.0;125.0
+461;"Amul Banana";"Fruits";"Banana";"Amul";105.0;131.25
+462;"Nestle Tomato";"Vegetables";"Tomato";"Nestle";110.0;137.5
+463;"Britannia Curd";"Dairy";"Curd";"Britannia";115.0;143.75
+464;"Tata Biscuits";"Snacks";"Biscuits";"Tata";120.0;150.0
+465;"Fortune Soft Drink";"Beverages";"Soft Drink";"Fortune";125.0;156.25
+466;"Dabur Cake";"Bakery";"Cake";"Dabur";130.0;162.5
+467;"Himalaya Frozen Corn";"Frozen Food";"Frozen Corn";"Himalaya";135.0;168.75
+468;"ITC Soap";"Personal Care";"Soap";"ITC";140.0;175.0
+469;"Parle Floor Cleaner";"Household";"Floor Cleaner";"Parle";145.0;181.25
+470;"Surf Excel Baby Lotion";"Baby Care";"Baby Lotion";"Surf Excel";150.0;187.5
+471;"Amul Orange";"Fruits";"Orange";"Amul";155.0;193.75
+472;"Nestle Onion";"Vegetables";"Onion";"Nestle";160.0;200.0
+473;"Britannia Butter";"Dairy";"Butter";"Britannia";165.0;206.25
+474;"Tata Namkeen";"Snacks";"Namkeen";"Tata";170.0;212.5
+475;"Fortune Tea";"Beverages";"Tea";"Fortune";175.0;218.75
+476;"Dabur Bun";"Bakery";"Bun";"Dabur";180.0;225.0
+477;"Himalaya Pizza";"Frozen Food";"Pizza";"Himalaya";185.0;231.25
+478;"ITC Toothpaste";"Personal Care";"Toothpaste";"ITC";190.0;237.5
+479;"Parle Dishwash";"Household";"Dishwash";"Parle";195.0;243.75
+480;"Surf Excel Baby Soap";"Baby Care";"Baby Soap";"Surf Excel";200.0;250.0
+481;"Amul Mango";"Fruits";"Mango";"Amul";205.0;256.25
+482;"Nestle Carrot";"Vegetables";"Carrot";"Nestle";210.0;262.5
+483;"Britannia Cheese";"Dairy";"Cheese";"Britannia";215.0;268.75
+484;"Tata Cookies";"Snacks";"Cookies";"Tata";220.0;275.0
+485;"Fortune Coffee";"Beverages";"Coffee";"Fortune";225.0;281.25
+486;"Dabur Muffin";"Bakery";"Muffin";"Dabur";230.0;287.5
+487;"Himalaya Fries";"Frozen Food";"Fries";"Himalaya";235.0;293.75
+488;"ITC Face Wash";"Personal Care";"Face Wash";"ITC";240.0;300.0
+489;"Parle Tissue";"Household";"Tissue";"Parle";245.0;306.25
+490;"Surf Excel Diapers";"Baby Care";"Diapers";"Surf Excel";250.0;312.5
+491;"Amul Grapes";"Fruits";"Grapes";"Amul";255.0;318.75
+492;"Nestle Spinach";"Vegetables";"Spinach";"Nestle";260.0;325.0
+493;"Britannia Paneer";"Dairy";"Paneer";"Britannia";265.0;331.25
+494;"Tata Popcorn";"Snacks";"Popcorn";"Tata";270.0;337.5
+495;"Fortune Energy Drink";"Beverages";"Energy Drink";"Fortune";275.0;343.75
+496;"Dabur Croissant";"Bakery";"Croissant";"Dabur";280.0;350.0
+497;"Himalaya Ice Cream";"Frozen Food";"Ice Cream";"Himalaya";285.0;356.25
+498;"ITC Lotion";"Personal Care";"Lotion";"ITC";290.0;362.5
+499;"Parle Garbage Bag";"Household";"Garbage Bag";"Parle";295.0;368.75
+500;"Surf Excel Baby Powder";"Baby Care";"Baby Powder";"Surf Excel";300.0;375.0
